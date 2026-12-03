@@ -12,6 +12,6 @@ for (const [,value] of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
   else assert.ok(fs.existsSync(path.join(root,value)),`Missing asset ${value}`);
 }
 for (const [,sheet] of fs.readFileSync(path.join(root,'styles/main.css'),'utf8').matchAll(/@import url\('\.\/([^']+)'\)/g)) assert.ok(fs.existsSync(path.join(root,'styles',sheet)),`Missing CSS ${sheet}`);
-assert.ok(html.includes('mailto:info@DracoTech.com'),'Contact destination required');
+assert.ok(html.includes('mailto:info@Draco.Solutions'),'Contact destination required');
 for(const item of ['navigation.js','contact.js','serve.cjs','build.cjs']) new (require('node:vm').Script)(fs.readFileSync(path.join(root,'scripts',item),'utf8'),{filename:item});
 console.log('PASS: local assets, anchors, unique IDs, heading, contact destination, CSS imports, JavaScript syntax.');

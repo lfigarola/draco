@@ -10,11 +10,11 @@ Run `node scripts/check.cjs` for asset, anchor, heading, and syntax checks. Run 
 
 ## Contact
 
-The inquiry form validates required fields and opens the visitor's email application with a message addressed to **info@DracoTech.com**. The visitor sends it from their email client. The page does not submit, store, or claim to deliver messages itself. A direct email link and a native mailto form remain available without JavaScript.
+The inquiry form validates required fields and opens the visitor's email application with a message addressed to **info@Draco.Solutions**. The visitor sends it from their email client. The page does not submit, store, or claim to deliver messages itself. A direct email link and a native mailto form remain available without JavaScript.
 
 ## Deploy
 
-The public site is configured for [GitHub Pages](https://lfigarola.github.io/draco/), with source in [lfigarola/draco](https://github.com/lfigarola/draco). Pushing to `main` runs integrity checks, builds `dist/`, and deploys only the public build through `.github/workflows/pages.yml`. Canonical, social metadata, and sitemap use this project URL. No custom domain is configured.
+The public website is [draco.solutions](https://draco.solutions/), with source in [lfigarola/draco](https://github.com/lfigarola/draco). Canonical, social metadata, and sitemap use this domain. The domain is served by an external host; its deployment integration is managed separately. The existing GitHub Pages workflow still runs integrity checks on pushes to `main`, builds `dist/`, and deploys that public build to [GitHub Pages](https://lfigarola.github.io/draco/) through `.github/workflows/pages.yml`. A successful Pages deployment does not by itself confirm an update on the external host.
 
 The local preview server exposes only public runtime files. Do not include `References/`, `Private/`, or development utilities in the published website. The deployment workflow uploads only `dist/`.
 
